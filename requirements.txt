@@ -1,0 +1,33 @@
+# ST-GAT Intrusion Detection System Requirements
+# Spatio-Temporal Graph Attention Network for Dynamic Intrusion Detection
+
+# Core Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Graph Neural Networks
+torch-geometric>=2.3.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Utilities
+tqdm>=4.65.0
+joblib>=1.3.0
+
+# Web Dashboard
+flask>=2.3.0
+
+# Packet Capture (optional but recommended)
+# On Windows: Also install Npcap from https://npcap.com/
+scapy>=2.5.0
+
+# Optional: GPU Support (uncomment if needed)
+# torch-cuda>=11.8

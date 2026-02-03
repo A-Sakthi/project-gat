@@ -1,0 +1,65 @@
+# Virtual environments
+stgat_env/
+venv/
+env/
+.venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs
+logs/
+*.log
+
+# Backup files
+backup/
+
+# Dataset (too large for git)
+Dataset/
+
+# Old dashboard versions
+dashboard.py
+dashboard_v2.py
+
+# Old run scripts
+run_windows.bat
+run_linux.sh
+start_ids.sh
+
+# Interface folder (not used)
+interface/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Results (can be regenerated)
+results/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Environment variables
+.env
+.env.local

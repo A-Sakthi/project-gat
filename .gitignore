@@ -27,8 +27,6 @@ dashboard.py
 dashboard_v2.py
 
 # Old run scripts
-run_windows.bat
-run_linux.sh
 start_ids.sh
 
 # Interface folder (not used)
